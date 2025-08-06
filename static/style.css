@@ -1,0 +1,102 @@
+/* General styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffe0ec, #fcd5ce, #f9c5d1, #fddde6);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+    color: #333;
+    text-align: center;
+    padding: 50px;
+    overflow-x: hidden;
+}
+
+/* Animate background */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Container styling */
+.container {
+    position: relative;
+    z-index: 10;
+}
+
+/* Heading */
+h1 {
+    font-size: 48px;
+    color: #c2185b;
+    margin-bottom: 20px;
+}
+
+/* Subheading */
+p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Input and button styling */
+input[type="text"] {
+    padding: 10px;
+    font-size: 18px;
+    width: 250px;
+    border: 2px solid #c2185b;
+    border-radius: 8px;
+    outline: none;
+    margin-right: 10px;
+    background-color: #fff0f6;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #c2185b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ad1457;
+}
+
+/* Message on greeting page */
+.message {
+    font-size: 22px;
+    color: #444;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+/* From line */
+.from {
+    font-style: italic;
+    font-size: 18px;
+    color: #555;
+    margin-top: 30px;
+}
+
+/* Falling flowers animation */
+.falling-flower {
+    position: absolute;
+    top: -100px;
+    width: 40px;
+    height: 40px;
+    animation: fall 10s linear infinite;
+    opacity: 0.8;
+    z-index: 0;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}

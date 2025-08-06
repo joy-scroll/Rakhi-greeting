@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Greeting</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <!-- Falling flower images -->
+    <div class="flower-container">
+        {% for i in range(20) %}
+            <img src="{{ url_for('static', filename='flower.png') }}" class="falling-flower" style="left: {{ (i * 5) % 100 }}%;" />
+        {% endfor %}
+    </div>
+
+    <!-- Greeting content -->
+    <div class="container greeting">
+        <h1>Happy Raksha Bandhan {{ name }}!</h1>
+        <p class="message">
+            Thank you for being my brother.<br>
+            Wishing you prosperity and goodness and love forever.<br>
+            I am always grateful for you.
+        </p>
+        <p class="from">– From Hiya 💖</p>
+    </div>
+</body>
+</html>
